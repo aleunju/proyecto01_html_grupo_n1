@@ -1,11 +1,155 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document1</title>
+    <meta name="description" content="Mi primer sitio web personal">
+    <link rel="stylesheet" href="style.css">
+    <title>Mi Primer Sitio - Mario Alejadro Canchi</title>
 </head>
+
 <body>
-    
+
+    <header class="header">
+        <div class="nombre-sitio">
+            <h1>Mi Primer Sitio - Mario Alejandro Canchi</h1>
+        </div>
+
+        <div class="logo">
+             <div class="imagen-logo">
+                    <img src="img/logo.png" alt="Imagen del logo">
+             </div>
+            <strong>MAC</strong>
+        </div>
+    </header>
+
+
+    <nav class="navegacion">
+        <a href="#inicio">Home</a>
+        <span>•</span>
+        <a href="#proyectos">Proyectos</a>
+        <span>•</span>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+
+    <main>
+
+        <section id="inicio" class="presentacion">
+            <h2>Hola, soy estudiante de Fundamentos de Programación Web</h2>
+
+            <p>
+                Aprendiendo HTML y CSS desde cero, paso a paso
+            </p>
+
+            <a href="#proyectos" class="boton">Empezar</a>
+        </section>
+
+        <section id="proyectos" class="seccion hobbies">
+            <h2>Mis Hobbies</h2>
+
+            <div class="hobbies-contenedor">
+
+                <article class="hobby">
+                    <div class="imagen-hobby">
+                        <img src="img/explorar.jpg" alt="Imagen relacionada con explorar">
+                    </div>
+                    <h3>Explorar</h3>
+                </article>
+
+                <article class="hobby">
+                    <div class="imagen-hobby">
+                        <img src="img/leer.jpg" alt="Imagen relacionada con leer">
+                    </div>
+                    <h3>Leer</h3>
+                </article>
+
+                <article class="hobby">
+                    <div class="imagen-hobby">
+                        <img src="img/fotografia.jpg" alt="Imagen relacionada con fotografía">
+                    </div>
+                    <h3>Fotografía</h3>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="seccion sobre-mi">
+            <h2>Sobre mí</h2>
+
+            <div class="sobre-contenedor">
+
+                <div class="foto">
+                    <img src="img/foto-perfil.jpg" alt="Foto personal">
+                </div>
+
+                <div class="descripcion">
+                    <p>
+                        Soy estudiante y estoy dando mis primeros pasos
+                        en el mundo de la programación web.
+                    </p>
+
+                    <p>
+                        Actualmente estoy aprendiendo HTML y CSS,
+                        desarrollando mis primeros proyectos y
+                        experimentando con diferentes diseños.
+                    </p>
+
+                    <p>
+                        Mi objetivo es continuar aprendiendo y mejorar
+                        mis habilidades para crear sitios web cada vez
+                        más completos y atractivos.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="contacto" class="seccion contacto">
+            <h2>Contacto</h2>
+
+            <form>
+
+                <label for="nombre">Nombre</label>
+                <input
+                    type="text"
+                    id="nombre"
+                    name="nombre"
+                    placeholder="Nombre"
+                    required
+                >
+
+                <label for="email">Email</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Email"
+                    required
+                >
+
+                <button type="submit" class="boton">
+                    Enviar
+                </button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+
+        <p>
+            © 2026 Mi Primer Sitio - Jujuy
+        </p>
+
+        <div class="redes">
+            <a href="alexmac0052@gmail.com">Email</a>
+            <a href="https://www.instagram.com/ale.carp/" target="_blank">Instagram</a>
+            <a href="-" target="_blank">GitHub</a>
+        </div>
+
+    </footer>
+
 </body>
 </html>
